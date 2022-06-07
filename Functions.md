@@ -1,0 +1,17 @@
+# Functions:
+- Main objectives: Updating slang/new words and differentiate confusing words so you can be a Grammar Nazi or talk to one without embarrassing yourself
+- Search words in Viet (primary) and English (secondary, pops up as meaning from an existing Viet word) The web is not focus on English-Viet translation
+- Some words can be easily translated to an English word equivalent
+- User built data
+- Each word has examples of usage that users can contribute and others can vote on the contributed words. Example that has the downvotes (5 times) more than upvotes will be flagged as suspicious to be removed.	
+- Each word has a list of synonyms to explain its meaning
+- Not every word needs to have meaning as some needs to be combined with another word to form meaning
+- Under each meaning, users can list usage examples. 
+- In cases that a word has 10+ meanings, it should be flagged as incorrect use of meaning/examples
+- Meaning = synonym
+- Section for popular slang words
+- Word that is local to a particular region is to be marked as so and its origin. The origin can be specific like a province or city, or can be generic like “southern” or “northern” or “central”
+ - Some words should be marked its scale in proper use, formal/informal.  
+- Should we implement ranking of user contribution? If so, we should have medal designs on their names just so they can flex 	
+- The word defining window/area should be clear of any usernames to give the clear view for definitions. Only contributor of the word has their name shown (small and subtle). The meaning/examples can have voting number shown so other can see if these are correct or properly posted. The contributor of meaning/examples can accumulate their vote points behind the scene. After a while, the name from the vote can show medal design for flexing.
+- The word’s total upvotes and downvotes = total upvotes/downvotes from the words meaning/examples.
