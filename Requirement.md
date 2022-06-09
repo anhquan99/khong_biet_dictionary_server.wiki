@@ -1,6 +1,5 @@
 # Requirement:
 - Main objectives: Updating slang/new words and differentiate confusing words so you can be a Grammar Nazi or talk to one without embarrassing yourself
-- Search words in Viet (primary) and English (secondary, pops up as meaning from an existing Viet word) The web is not focus on English-Viet translation
 - Some words can be easily translated to an English word equivalent
 - User built data
 - Each word has examples of usage that users can contribute and others can vote on the contributed words. An example that has the downvotes (5 times) more than upvotes **will be flagged as deleted and can not be shown to the users**.	
