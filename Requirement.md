@@ -1,15 +1,13 @@
 # Requirement:
 - Main objectives: Updating slang/new words and differentiate confusing words so you can be a Grammar Nazi or talk to one without embarrassing yourself
-- Some words can be easily translated to an English word equivalent
 - User built data
 - Each word has examples of usage that users can contribute and others can vote on the contributed words. An example that has the downvotes (5 times) more than upvotes **will be flagged as deleted and can not be shown to the users**.	
-- Each word has a list of synonyms to explain its meaning
 - Not every word needs to have a meaning as some need to be combined with another word to form meaning
 - Under each meaning, users can list usage examples. 
 - In cases that a word has 10+ meanings, it should be flagged as incorrect use of meaning/examples
-- Meaning = synonym
 - Section for popular slang words
-- Some words should be marked its scale in proper use, formal/informal.  
+- Word can has original meaning and slang meaning
+- User can have bookmark
 - Should we implement ranking of user contribution? If so, we should have medal designs on their names just so they can flex 	
 - The word defining window/area should be clear of any usernames to give the clear view for definitions. Only contributor of the word has their name shown (small and subtle). The meaning/examples can have voting number shown so other can see if these are correct or properly posted. The contributor of meaning/examples can accumulate their vote points behind the scene. After a while, the name from the vote can show medal design for flexing.
 - The word’s total upvotes and downvotes = total upvotes/downvotes from the words meaning/examples.
