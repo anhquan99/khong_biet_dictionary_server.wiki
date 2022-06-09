@@ -1,4 +1,4 @@
-# Functions:
+# Requirement:
 - Main objectives: Updating slang/new words and differentiate confusing words so you can be a Grammar Nazi or talk to one without embarrassing yourself
 - Search words in Viet (primary) and English (secondary, pops up as meaning from an existing Viet word) The web is not focus on English-Viet translation
 - Some words can be easily translated to an English word equivalent
