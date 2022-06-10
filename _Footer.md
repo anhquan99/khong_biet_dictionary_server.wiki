@@ -1,9 +1,9 @@
 Cập nhật và dịch nghĩa từ, cụm từ, từ lóng,... bằng tiếng Việt
 Có 2 nhóm từ được định nghĩa:
-	Từ dân (user-build) và Từ điển (admin-build)
-	Từ điển định nghĩa đầy đủ và rõ ràng (danh từ, tính từ, động từ . . .)
-	Cả TỪ DÂN và TỪ ĐIỂN sẽ có 1 định nghĩa và 1 ví dụ cách xài
-	Từ dân không được có hơn 10+ định nghĩa
+Từ dân (user-build) và Từ điển (admin-build)
+Từ điển định nghĩa đầy đủ và rõ ràng (danh từ, tính từ, động từ . . .)
+Cả TỪ DÂN và TỪ ĐIỂN sẽ có 1 định nghĩa và 1 ví dụ cách xài
+Từ dân không được có hơn 10+ định nghĩa
 Định nghĩa phải đăng nhập (admin duyệt mới được đăng lên)
 Tối đa 1 ngày 10 định nghĩa 1 tài khoản
 Bookmark và Report trên thẻ định nghĩa (phải đăng nhập)
