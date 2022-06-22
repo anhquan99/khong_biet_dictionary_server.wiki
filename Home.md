@@ -1,23 +1,25 @@
-Cập nhật và dịch nghĩa từ, cụm từ, từ lóng,... bằng tiếng Việt
+Update and Define meanings for words, phases, slangs in Vietnamese
 
-Có 2 nhóm từ được định nghĩa:
+There are 2 main categories of word to be defined:
+Từ dân (user-build) and Từ điển (admin-build)
+Từ điển is a core, original dictionary (definition in academic words)
 
-Từ dân (user-build) và Từ điển (admin-build)
-Từ điển định nghĩa đầy đủ và rõ ràng (danh từ, tính từ, động từ . . .)
-Cả TỪ DÂN và TỪ ĐIỂN sẽ có 1 định nghĩa và 1 ví dụ cách xài
-Từ dân không được có hơn 10+ định nghĩa
-Định nghĩa phải đăng nhập (admin duyệt mới được đăng lên)
-Bookmark và Report trên thẻ định nghĩa (phải đăng nhập)
-Tổng số vote của 1 từ = tổng số vote của tất cả các định nghĩa
-Huy hiệu có hiệu ứng, huy hiệu dựa trên các cột mốc 10-100-1000...
+A words defined call a definition
+Both Từ dân and Từ điển, word's definition including meaning + example
+Từ dân word can't have more than 10 meanings per definition 
+Have to login to define a word (contribute definition to Từ dân)
+Bookmark and report in a definition (have to login)
+Vote on 1 word = summary of all definitions (user contribute) vote
+Medal have effects, medal base on milestone 10-100-1000 upvote
 
-Xếp rank dựa trên tổng số vote, sau đó dựa trên số bài post
-Tổng số vote xuống -100 sẽ bị flag là troll?
-Trang cá nhân hiện cả tổng vote + tổng post
-Có 1 mục những từ nổi gần đây
+Rank based on vote of an account, then base on the number of post
+If the vote of an account reach -100 can be flagged as a troll?
+User page show vote + post (number)
 
-Mục 1 từ ngẫu nhiên
+Including a section show popular words recently
 
-Mục mua ly cafe (ủng hộ admin)
+A button to a random word page.
 
-link Figma thiết kế: https://www.figma.com/file/O5aHCLz8kNlAGqj75uC7cD/Untitled?node-id=0%3A1
+A "Buy a coffee" section for donation to devs.
+
+Figma design link: https://www.figma.com/file/O5aHCLz8kNlAGqj75uC7cD/Untitled?node-id=0%3A1
