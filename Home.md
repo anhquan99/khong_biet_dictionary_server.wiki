@@ -22,4 +22,4 @@ A button to a random word page.
 
 A "Buy a coffee" section for donation to devs.
 
-Figma design link: https://www.figma.com/file/O5aHCLz8kNlAGqj75uC7cD/Untitled?node-id=0%3A1
+Figma design link: https://www.figma.com/file/IMKG35XyEdFSyrh53Y3oJ7/Untitled
